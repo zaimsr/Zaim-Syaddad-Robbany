@@ -1,0 +1,8 @@
+{
+  "name": "IoT Smart Home Controller",
+  "description": "A technical dashboard for controlling relays and monitoring DHT11 sensors via ESP32/ESP8266, featuring real-time updates and Telegram integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
